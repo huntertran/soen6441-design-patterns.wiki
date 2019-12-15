@@ -1,1 +1,7 @@
-Welcome to the soen6441-design-patterns wiki!
+SOEN 6441 - ADVANCED PROGRAMMING PRACTICES
+
+Concordia University
+
+Montreal, Quebec, Canada
+
+FALL 2019
